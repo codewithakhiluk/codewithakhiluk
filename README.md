@@ -84,15 +84,15 @@ I am actively building expertise in Python, Machine Learning, DevOps, and cloud 
 
 ### 🔹 **Thrive Clothing Inventory**
 
-A Python project to manage a clothing store’s inventory, customers, and orders. Keep track of products, stock, and orders via a simple command-line interface.
+        A Python project to manage a clothing store’s inventory, customers, and orders. Keep track of products, stock, and orders via a simple command-line interface.
 
 ### 🔹 **LLM-Based Chat Assistant**
 
-A conversational assistant powered by LLM APIs for productivity.
+        A conversational assistant powered by LLM APIs for productivity.
 
 ### 🔹 **Email Classification Automation**
 
-Model that auto-categorizes and prioritizes incident-related emails.
+        Model that auto-categorizes and prioritizes incident-related emails.
 
 ---
 
