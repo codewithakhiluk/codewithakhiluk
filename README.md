@@ -82,9 +82,9 @@ I am actively building expertise in Python, Machine Learning, DevOps, and cloud 
 
 ## 📂 Featured Projects (AI-Focused)
 
-### 🔹 **AI Resume Analyzer (Coming Soon)**
+### 🔹 **Thrive Clothing Inventory**
 
-A machine learning tool that evaluates resumes and provides improvement suggestions.
+A Python project to manage a clothing store’s inventory, customers, and orders. Keep track of products, stock, and orders via a simple command-line interface.
 
 ### 🔹 **LLM-Based Chat Assistant**
 
